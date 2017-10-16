@@ -7,3 +7,12 @@ Whether you are an aspiring entrepreneur looking to build your client base, or a
 
 ## Technologies
 This project is built on React Native and Ruby on Rails. Ruby on Rails allows for quick development through many ready-made plugins and modules, which reduces the need for boilerplate code. On the front-end React Native is used   because of its strong performance for mobile environments as well as the ability to use the same code for deployment on IOS and Android. This will allow our app to be available for most users in minimal time.
+
+## Design Documents 
+[View Wireframes](https://github.com/sohbr/artis/blob/master/docs/Artis.png)
+
+## Future Directions 
+### Location Filter 
+This will allow certain categories to be automatically filtered by location so users will only see post within their set radius.
+
+### 
